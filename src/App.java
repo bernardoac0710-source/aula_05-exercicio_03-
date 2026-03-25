@@ -23,11 +23,12 @@ public class App {
                 double resultadosub = num1 - num2;
                 String formatado2 = String.format("%.2f", resultadosub);
                 System.out.print(formatado2);
-
+                break;
             case 3:
                 double resultadomult = num1 * num2;
                 String formatado3 = String.format("%.2f", resultadomult);
                 System.out.print(formatado3);
+                break;
             case 4:
                 if (num2 == 0) {
                     System.out.print("divisao por 0 nao é permitida");
